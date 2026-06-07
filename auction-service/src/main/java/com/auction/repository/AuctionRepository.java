@@ -1,0 +1,13 @@
+package com.auction.repository;
+
+import com.auction.entity.Auction;
+import com.auction.entity.AuctionStatus;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.List;
+
+public interface AuctionRepository extends JpaRepository<Auction, Long> {
+
+    List<Auction> findByStatus(AuctionStatus status);
+
+}

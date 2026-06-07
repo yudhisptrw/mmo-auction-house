@@ -1,0 +1,16 @@
+com\auction\dto\CreateAuctionRequest.class
+com\auction\entity\Bid.class
+com\auction\entity\Auction$AuctionBuilder.class
+com\auction\entity\Auction.class
+com\auction\controller\AuctionController.class
+com\auction\entity\Bid$BidBuilder.class
+com\auction\entity\AuctionStatus.class
+com\auction\service\AuctionService.class
+com\auction\entity\Base.class
+com\auction\kafka\BidPlacedEvent.class
+com\auction\repository\AuctionRepository.class
+com\auction\repository\BidRepository.class
+com\auction\dto\PlaceBidRequest.class
+com\auction\AuctionApplication.class
+com\auction\dto\AuctionResponse$AuctionResponseBuilder.class
+com\auction\dto\AuctionResponse.class

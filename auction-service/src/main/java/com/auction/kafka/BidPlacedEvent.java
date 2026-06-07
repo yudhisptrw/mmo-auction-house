@@ -1,0 +1,1 @@
+package com.auction.kafka; public record BidPlacedEvent(Long auctionId, Long bidderId, java.math.BigDecimal amount){}
